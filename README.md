@@ -28,8 +28,8 @@ Backend
 - Uses Stability AI API for image transformation
 
 APK Download
-[Download APK](#) ← add link after build
+https://drive.google.com/file/d/11LDw81AsktSYuDNHCm_3MGv9QOttf5Og/view?usp=sharing
 
  Screen Recording
-[Watch Demo](#) ← add link after recording
+https://drive.google.com/file/d/10Ph-G8drPEZp_ZgbgSCYQZhRXg-Vx0ya/view?usp=sharing 
 
